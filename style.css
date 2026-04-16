@@ -1,0 +1,91 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #eee8e8;
+  color: #333;
+}
+header {
+  background: #042230;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+}
+nav ul li {
+  margin: 0 15px;
+}
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+nav ul li a:hover {
+  color: #ff5e00;
+}
+main {
+  padding: 20px;
+}
+section {
+  margin-bottom: 20px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+table, th, td {
+  border: 1px solid #080404;
+}
+th, td {
+  padding: 10px;
+  text-align: center;
+}
+tr:hover {
+  background: #e6f7ff;
+}
+form {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  margin: auto;
+}
+label {
+  margin-top: 10px;
+}
+input, textarea, button {
+  padding: 8px;
+  margin-top: 5px;
+}
+button {
+  background: #0f2733;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+button:hover {
+  background: #102935;
+}
+footer {
+  background: #14242d;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+}
+@media (max-width: 600px) {
+  nav ul {
+    flex-direction: column;
+  }
+  table, th, td {
+    font-size: 14px;
+  }
+}
